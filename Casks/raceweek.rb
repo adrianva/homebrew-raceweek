@@ -1,6 +1,6 @@
 cask "raceweek" do
-  version "0.1.0-beta14"
-  sha256 "25d68a2737aaed32f5499eba853949ad9bb930156b0a5a561edc8981f8488f7c"
+  version "0.1.0-beta15"
+  sha256 "7da0c9030ee094d648dddadb4685659bec8a09f6f7cb929ebc714b87dca09483"
 
   url "https://github.com/adrianva/homebrew-raceweek/releases/download/v#{version}/RaceWeek-v#{version}.dmg"
   name "RaceWeek"
